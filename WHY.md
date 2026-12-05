@@ -1,0 +1,13 @@
+# WHY — Why This Repo Exists
+
+*A human note from the author, separate from the dossier. The dossier below is the research; this is why the research happened.*
+
+The idea that Jesus has already returned — and that we are already in the "end times" — seems quite fantastical to me on its surface. I hadn't run into it before; it was brought to my attention by friends that I care deeply about. I've been messing around with local AI LLMs and agents for the last year, like many others, so I sent my agent out on a quest to dig in and "find the truth" — or at least tell me what videos to dig into first. Honestly, I don't know if the first 15 transcripts the AI pulled are the most convincing or not, but I've heard enough.
+
+I'm generally the kind of person that likes looking at and considering fringe viewpoints, but I'm generally pretty opposed to elaborate conspiracy theories — especially the ones where every discrediting blow just gets turned into more evidence supporting a cover-up. At the point where things become impossible to discredit or reason about is when I lose interest and walk away. I'm not saying we're at that place here; I'm just describing my personal biases, because they shaped what I did. I think it's possible to affirm supernatural events without being forced to totally give up on reason or fall prey to every conspiracy theory. Extraordinary claims require extraordinary evidence.
+
+This repo is an attempt to apply that standard. The dossier documents the "700 extra years" theory on its own terms — what it claims, who claims it, what the "evidence" is, and what the ecosystem around it looks like, including the money. It starts from curiosity, not mockery: let's see what's actually here.
+
+And here is my conclusion, stated plainly: ultimately, I don't find the preterist content compelling in any way. I find the idea that a small group of people have found a way to monetize by peddling a fringe theory a *way* more likely explanation. The financial gains, uncovering the "real truth," jumping on the 2016 clown scare — all of it is so ridiculous that it's hard to even honestly engage with it. Don't get me wrong: all of this sounds like potentially great science fiction. A franchise like *Stargate* has done an amazing job of blending parts of ancient history into a mythology that makes an amazing backdrop and compelling stories. But that's not something that shapes the way I view the world.
+
+One last thing, for the record: as of December 4th, 2026, this is the 6th repo on GitHub that even mentions the word "preterist." That was absolutely mind-blowing to me. So if you stumble across this repo and are trying to figure out *why* — you now have your answer.

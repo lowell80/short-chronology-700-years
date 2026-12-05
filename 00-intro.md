@@ -1,7 +1,7 @@
 # 00 — Intro: Executive Summary, Concept Map, Topic Map, Index
 
 > **Research dossier: "The 700 Extra Years" short-chronology theory** — how a fringe compressed-chronology claim (from German historian Gunnar Heinsohn) was fused with Christian "Little Season" eschatology and turned into a monetized content niche (2023–2026).
-> Compiled 2026-12-04. All sources accessed 2026-12-04. Quotes are from auto-generated YouTube captions (transcription errors possible) and are always attributed to video + timestamp.
+> Compiled 2026-12-04 (financials + preterism deep-dive added 2026-12-05). Sources accessed 2026-12-04/05. Quotes are from auto-generated YouTube captions (transcription errors possible) and are always attributed to video + timestamp.
 
 ## 1. Executive summary
 
@@ -11,7 +11,7 @@
 
 **The status.** The claim is rejected by mainstream archaeology, geology, and chronology. The first millennium is independently anchored by dendrochronology (absolutely dated tree rings to 12,410 cal BP), ice cores (annual layers with the ~934/939 CE volcanic fingerprint), radiocarbon, coin hoards, and multiple non-Western calendars (Islamic, Chinese, Maya) plus recorded eclipses — none of which show a 700-year gap. The "evidence" in the corpus is a *rhetorical* package (a guided tour of Heinsohn's slides, a hearsay "pilot" story, a "35,000 sites, no counterexample" challenge), not a positive archaeological finding.
 
-**The ecosystem.** The theory circulates in a small, tightly cross-promoting cluster: **JT_FOLLOWS_JC** (71K subs; the amplifier), **UnderstandingConspiracy / Paul Stobbs** (11K subs, 5 videos; the originator of the Christian variant; his *Nephilim Looked Like Clowns* book is published on Amazon), and **Var Valley** (887 subs; the interview channel that uploaded Heinsohn's 2011 lecture). Monetization runs through YouTube AdSense, a wellness-supplement sponsor (Modern Roots Life), Patreon, a premium Telegram show ("JT's Mixtape"), merch, a GoFundMe→Amazon book pipeline, and a "faith-based creator coaching" business (Echoes of Truth Network). There is **no mainstream-media coverage**; the theory's function is *retention* (an end-time countdown), not *information*.
+**The ecosystem.** The theory circulates in a small, tightly cross-promoting cluster: **JT_FOLLOWS_JC** (71K subs; the amplifier), **UnderstandingConspiracy / Paul Stobbs** (a two-channel operation, ~139K subs combined — **128K on UnderstandingConspiracy (902 videos)** plus an 11K Understanding Creativity channel (25 videos), per the 2026-12-05 Data API re-verification — see `08-financials.md` for the corrections to the smaller 2026-12-04 picture), and **Var Valley** (887 subs; the interview channel that uploaded Heinsohn's 2011 lecture). Monetization runs through YouTube AdSense, a wellness-supplement sponsor (Modern Roots Life), Patreon, a premium Telegram show ("JT's Mixtape"), merch, a GoFundMe→Amazon book pipeline, and a "faith-based creator coaching" business (Echoes of Truth Network). There is **no mainstream-media coverage**; the theory's function is *retention* (an end-time countdown), not *information*.
 
 **Bottom line.** This is a three-source fusion — Heinsohn's archaeology + preterist "Little Season" eschatology + the "Mud Flood/Tartaria" lost-world narrative — in which the history is evidence for the end-time, not the other way around. It is a *faith claim wearing an archaeological costume*, sustained by a community for whom the "conspiracy theory" label is managed rhetorically (reframed as "spreading the gospel") rather than answered evidentially.
 
@@ -64,8 +64,8 @@ flowchart TD
     V4["Satan's Little Season — Ep 100"]
     V5["Did Christ's 1,000-Year Reign Already Happen?"]
     BRIAN["BRIAN 'BENNIS THE MENACE' (<i>Ancient Angels</i>; 'Mud Flood was Armageddon'; Tartaria / 'old world')<br/>+ AlphaTalkz (Vitali), JasonJack ('Humanly Curious'), 'Apollo' (Broadcasting Seeds), Demon Racer"]
-    MONJT["JT: AdSense + Modern Roots Life (sponsor) + Mixtape (Telegram) + Patreon + jtfollowsjc.com (merch, Members Only) + Echoes of Truth Network (coaching)"]
-    MONUCON["ucon: book (GoFundMe £12,758/£15K → Amazon, B0D8FPB89G) + Rumble + Patreon"]
+    MONJT["JT: AdSense + Modern Roots Life (sponsor) + Mixtape (Telegram) + Patreon + jtfollowsjc.com (merch, $30; 'Members Only' now a dead link) + Echoes of Truth Network (coaching)"]
+    MONUCON["ucon: book (GoFundMe £12,758/£15K → Amazon, B0D8FPB89G) + Rumble — no live page found for the Patreon/Teespring/PayPal/Telegram rails mentioned in-corpus (2026-12-05)"]
 
     VEL --> KRONOS
     KRONOS --> HEINSOHN

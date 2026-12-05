@@ -29,24 +29,26 @@
 | [[`06-claims-and-rhetoric.md`](06-claims-and-rhetoric.md)](06-claims-and-rhetoric.md) | The claims ledger: 12 entries, each with the verbatim quote, timestamp, counter-evidence, and assessment — plus the 9 rhetorical devices in play |
 | [[`07-the-machine.md`](07-the-machine.md)](07-the-machine.md) | How the preterist content machine works: the five layers (onboarding / argumentation / exegesis / sourcing / amplification), the empty 31,102-verse commented-Bible template, map-vs-source, and the pipeline from respectable preterism to the feed |
 | [[`08-financials.md`](08-financials.md)](08-financials.md) | Follow the money (2026-12-05): the 3-book Stobbs series (Vol II Aug 2026 + Complete Works Dec 2026), the full publishing data, every platform rail (Patreon tiers, the 441-member Mixtape, merch, the price-hidden EoT coaching + MRL sponsorship), and the two-tier verified/estimated revenue tables — plus the corrections (Stobbs' hidden 128K channel, "Joe Telford" name candidate) |
+| [`WHY.md`](WHY.md) | The human note: why this repo exists (the author's rationale, separate from the research) |
 | [`SOURCE_LOG.md`](SOURCE_LOG.md) | Every source, verification status, and access failure, dated 2026-12-04/05 |
 
 ## Repository layout
 
 ```
+├── WHY.md                                    # the author's human note (why this exists)
 ├── [00-intro.md](00-intro.md) … [07-the-machine.md](07-the-machine.md), [08-financials.md](08-financials.md)   # the deliverables
 ├── SOURCE_LOG.md                             # full source register
 ├── RESEARCH_PROMPT.md                        # the original research brief
 ├── transcripts/                              # 14 timestamped transcript files (corpus)
 └── raw/                                      # raw material
     ├── *.txt / *.vtt                         # raw transcripts (yt-dlp)
-    ├── research_*.md                         # 4 web-research briefs (subagent + direct)
+    ├── research_*.md                         # 12 web-research notes (subagent + direct)
     └── vtt2txt.py                            # transcript helper script
 ```
 
 ## Method (in one paragraph)
 
-The corpus is 14 videos (7h 40m of content) from three channels — JT_FOLLOWS_JC, UnderstandingConspiracy, Var Valley — transcribed via yt-dlp and read in full. The web research (all sources accessed **2026-12-04**) covered: the theory's academic lineage (Wikipedia + primary sources incl. Kitchen 1991 full text, Fomenko's full 7-volume text, the 1974 AAAS symposium transcript), the creators' real-world footprint (channel metadata via yt-dlp, websites, the GoFundMe, Amazon, structured data), and the reception record (named critics, the RAS pseudoscience determinations, the absence of mainstream coverage). Where a claim rests on a single source, it is flagged 🟡.
+The corpus is 14 videos (19h 07m of content) from three channels — JT_FOLLOWS_JC, UnderstandingConspiracy, Var Valley — transcribed via yt-dlp and read in full. The web research (sources accessed **2026-12-04/05**, re-verified live 2026-12-05 — `raw/verification_web_2026-12-05.md`) covered: the theory's academic lineage (Wikipedia + primary sources incl. Kitchen 1991 full text, Fomenko's full 7-volume text, the 1974 AAAS symposium transcript), the creators' real-world footprint (channel metadata via yt-dlp + YouTube Data API, websites, the GoFundMe, Amazon, structured data), and the reception record (named critics, the RAS pseudoscience determinations, the absence of mainstream coverage). Where a claim rests on a single source, it is flagged 🟡.
 
 ## How to read it
 

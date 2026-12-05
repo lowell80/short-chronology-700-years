@@ -29,7 +29,7 @@
 - **Overstatements:** "that can't happen" — the absence of superposition *can* and *does* happen without a 700-year gap; the claim converts a *pattern at selected sites* into a *universal law*.
 - **Fallacies:** **cherry-picking** (the sample is selected for the absence); **hasty generalization** (from selected sites to "the strata"); **false cause** (the absence is explained by the gap, when the gap is the thing to be explained).
 - **Emotional appeals:** the "just dig and see" empiricist posture (makes the *opponent* the one who "avoids the evidence"); the rhetorical question ("so what's under the Roman stuff? Nothing.") frames the absence as a *revelation*.
-- **Counter-evidence:** the documented mechanisms above; the presence of 3rd–9th-c. strata at numerous sites (source: [`05-assessment.md`](05-assessment.md) row 1.2).
+- **Counter-evidence:** the documented mechanisms above; the presence of 3rd–9th-c. strata at numerous sites (source: [`05-assessment.md`](05-assessment.md) row 1.5 and §1A).
 
 ### C3. "35,000 Roman sites, no stratigraphy" (the challenge)
 - **Claim (near-verbatim):** "…literally he's talking about 35,000 Roman sites and he's saying there's not one example that shows stratigraphy that shows older civilizations under them… he's literally saying that you want Pro you got to show me proof that that I'm wrong you got to dig down into the Earth you actually have to go do the groundwork to say that I'm wrong about this." — JT, *Part 3* [01:18:23–01:18:42].

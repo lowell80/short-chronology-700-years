@@ -10,7 +10,7 @@ The repositories, taken together, map cleanly onto a five-layer content pipeline
 |---|---|---|---|
 | **Onboarding** | Turn a curious viewer into a believer in the *category* ("preterism") | `Preterist-Central` — one Tailwind page, "Understanding Preterism — A Biblical Perspective" (Types, Key Scriptures, Resources) | Live, generic, zero scholarly content |
 | **Argumentation** | Produce the *arguments* at scale | `dan3-website` — 674 files: 36 "studies" + 399 evidence items on the day-year principle and the AD 70 question | **LLM-generated**, uncited (§4) |
-| **Exegesis** | Produce verse-level AD 70 glosses as data | `preteristcomentedbible` — the whole KJV as 67 JSON files, 31,102 verses, a Vue/Vite + Vuetify viewer, a Go server stub | **An empty template** — 0 comments written (§2) |
+| **Exegesis** | Produce verse-level AD 70 glosses as data | `thepreterist/preteristcomentedbible` — the whole KJV as **67 verse-JSON files (66 book files + a Books.json index), 31,102 verses**, a Vue/Vite + Vuetify viewer, a Go server stub | **An empty template** — 0 comments written (§2) |
 | **Sourcing** | Attach primary sources to the claims | `The-Preterist-Perspective` — annotations of Eusebius, Josephus, Tacitus for the AD 70 case | Real sources, broken citations (§3) |
 | **Amplification** | Move the audience | The video tier — JT, ucon, JasonJack (see [`03-creators.md`](03-creators.md), [`06-claims-and-rhetoric.md`](06-claims-and-rhetoric.md)) | The layer that actually works |
 
@@ -21,7 +21,7 @@ The first four layers are *infrastructure*. None of them, on its own, reaches an
 `preteristcomentedbible` is the cleanest specimen of what the movement's *output form* looks like — and of where the content is missing.
 
 **What it is:**
-- The complete KJV machine-readable: **67 books, 31,102 verses**, each verse a JSON object with exactly two fields — `verse` and `text`.
+- The complete KJV machine-readable: **67 verse-JSON files (66 book files + a Books.json index), 31,102 verses**, each verse a JSON object with exactly two fields — `verse` and `text`.
 - A reader app: Vue 3 + Vite + Vuetify (`views/`), plus a `server.go` stub — i.e., the project is designed as a *service* (Bible data + commentary API), not a document.
 - The README, in the project's own words: *"The commented Preterist Bible, aims to provide a space for commentaries on the preterist perspective. Note: There is a typo in the repository name, but this will not be part of the final product."*
 
@@ -45,9 +45,9 @@ For the ledger: this repository supports no claim in the dossier. It is an *arti
 
 ## 4. The argumentation layer: LLM-generated
 
-`dan3-website` (674 files) is a 2026 comparative corpus: 36 "studies" and 399 evidence items covering the day-year principle and the AD 70 question. It is **LLM-generated and uncited** — it is a *map of the debate*, not a participant in it.
+`dan3-website` (674 files) is a 2026 comparative corpus: 36 "studies" (the repo's own counts disagree — 31–39 depending on which page you read) and 399 evidence items covering the day-year principle and the AD 70 question. It is **LLM-generated and uncited** — it is a *map of the debate*, not a participant in it.
 
-Its one useful property for the dossier is **independence**: its catalog of objections to the day-year principle mirrors, item for item, the dossier's own 1,260/1,776 analysis in [`05-assessment.md`](05-assessment.md). Two independent derivations, the same objections. That is a sanity check on the assessment, not a citation — and the dossier says so explicitly (see the source note in [`04-preterism.md`](04-preterism.md)).
+Its one useful property for the dossier is **independence**: its catalog of objections to the day-year principle mirrors, item for item, the dossier's own 1,260-days/1776 variant analysis ([`04-preterism.md`](04-preterism.md) Part 2; `06` C12). Two independent derivations, the same objections. That is a sanity check on the assessment, not a citation — and the dossier says so explicitly (see the source note in [`04-preterism.md`](04-preterism.md)).
 
 ## 5. The pipeline: from respectable preterism to the feed
 

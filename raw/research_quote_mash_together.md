@@ -8,7 +8,7 @@
 
 ## Where it was found (downstream)
 
-- **Amazon product description** of *Did the Nephilim Look Like Clowns?: A Review of Paul Stobbs' Theory* (ASIN **B0F23ST1FX**, $20.00, 3.0★ / 274 ratings). The quote appears as a **pull-quote with no source attribution**, closing a sarcastic description:
+- **Amazon product description** of *Did the Nephilim Look Like Clowns?: A Review of Paul Stobbs' Theory* (ASIN **B0F23ST1FX**, $20.00, 3.0★ / 274 ratings — ⚠️ corrected 2026-12-05 re-verification: **4 ratings**; the "274" was a copy-paste of Vol I's count). The quote appears as a **pull-quote with no source attribution**, closing a sarcastic description:
 
   > "What commenced as a hardcore hallucinogenic drug flashback has become one of the latest hip fad trends amongst fans of pop-Nephilology (un-biblical tall-tales sold to Christians). Paul Stobbs claims to have uncovered that the Nephilim (Genesis 6 and Numbers 13) looked like clowns. Is his conclusion logical, bio-logical, and theo-logical? Do the many resources to which he appeals paint a cogent picture of them? Are the linguistics and categories upon which he builds his case viable? All such questions, and more, are answered in this review of his book, 'The Nephilim Looked Like Clowns: Volume I: The History.' '…I just kind of mashed stuff together…' —Paul Stobbs"
 

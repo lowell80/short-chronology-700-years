@@ -25,7 +25,7 @@
 
 ## Per-video summaries
 
-**View counts (yt-dlp, 2026-12-04):** Var Valley Heinsohn = 13,021 · *Timeline Shenanigans* = 19,202 · *Timeline Speculations* = 12,249 · *1260 Days* = 9,152 · ***The Little Season Theory #1* = 130,582** (ucon's breakout — ~10× his other videos) · *Timelines Pt 2* = 14,345 · **Part 1 = 75,450** · Part 2 = 29,044 · Part 3 = 31,575 · *Biblical Case 1st Century* = 32,891 · *6th Century Apocalypse* = 15,402 · *UFOs & End of the Old World* = 22,131 · ***Ep 100* = 103,358** (JT's most-viewed video) · *1,000-Year Reign* = 33,282. (The two highest-traffic items in the whole corpus are the 2024 breakout video and the 2026 milestone — the funnel's entry and retention points, respectively.)
+**View counts (yt-dlp, 2026-12-04):** Var Valley Heinsohn = 13,021 · *Timeline Shenanigans* = 19,202 · *Timeline Speculations* = 12,249 · *1260 Days* = 9,152 · ***The Little Season Theory #1* = 130,582** (ucon's largest corpus video — ~10× his other corpus videos; his channel's top video overall is 620K, outside the corpus, `08` §1.3 R1) · *Timelines Pt 2* = 14,345 · **Part 1 = 75,450** · Part 2 = 29,044 · Part 3 = 31,575 · *Biblical Case 1st Century* = 32,891 · *6th Century Apocalypse* = 15,402 · *UFOs & End of the Old World* = 22,131 · ***Ep 100* = 103,358** (JT's most-viewed long-form video — a Short on his channel reaches 407K) · *1,000-Year Reign* = 33,282. (The two highest-traffic items in the whole corpus are the 2024 breakout video and the 2026 milestone — the funnel's entry and retention points, respectively.)
 
 ### 1. Var Valley — *The 10th Century CE Catastrophe / A New Chronology Part I | Professor Gunnar Heinsohn* (2023-11-26, 2:00:00)
 - The **primary source** of the whole corpus: a recording of Heinsohn's 74-minute presentation (with framing/Q&A), uploaded by the interview channel Var Valley (887 subs).
@@ -45,7 +45,7 @@
 
 ### 3. ucon — *Timeline Speculations (Little season Theory)* (2024-05-02, 28:02)
 - Paul (ucon) presents his "speculations" (his word) on the millennium's dating — the **origin video** of the Christian variant.
-- Floats the **480 AD millennium-start** variant: Christ may have returned in 70 AD (the preterist event) but "the reign didn't begin until 400 years later" (480 AD) [00:07:47–00:08:14].
+- Floats the **480 AD millennium-start** variant: Christ may have returned in 70 AD (the preterist event) but "the reign didn't begin until 400 years later" (the quote yields 470 CE; "480" is the variant's rounded label) [00:07:47–00:08:14].
 - Develops the **mud flood as the mechanism** of the 930s: the "woman" of Revelation 12, the dragon's wrath, the ground "absorbed the water which then turned the dirt into mud which then flowed downhill" [00:23:28–00:23:56].
 - "544 years of little season" [00:05:26] — an early, *dated* version of the Little Season (the number varies by variant; the community's self-correction is visible).
 - **Key claims:** 480 AD variant; mud-flood mechanism; the "little season" as a dated era.
@@ -104,7 +104,7 @@
 ### 11. JT_FOLLOWS_JC — *Did John Live to Witness the 6th Century Apocalypse?* (2025-11-14, 1:44:12)
 - The title *inverts* the standard dating: on the compressed timeline, the apostle John's "apocalypse" is dated to the **6th century** (the "6th century" being, on the short chronology, the real date of the 930s).
 - The theory is extended to *date the book of Revelation itself* — John "lived to witness" the events he wrote about.
-- Co-hosted with "Josh Trux of Modern Roots Life" (the sponsor's presence in the format is visible).
+- Co-hosted with the sponsor's co-host billed on-air as "Josh Trux of Modern Roots Life" (a name with no web record — `08` §1.2 #9; the sponsor's presence in the format is visible).
 - **Key claims:** the 6th-century dating of Revelation; John as a *witness*, not a prophet of the future.
 - **Status:** the theory's most *exoteric* move — it re-dates a canonical text.
 
@@ -164,4 +164,4 @@ If you have limited time, watch in this order (entry points first):
 | 12 | #10 Biblical Case 1st Century (2025-08-10) | 2:03 | The preterist substrate made standalone. |
 | 13–14 | #5, #6 (ucon Pt 1 & 2) | 22:20 + 26:07 | The remaining formative ucon videos (lower priority: they are the pre-canonical iterations of #3). |
 
-**Total corpus runtime: ~27.5 hours.** The "core" (items 1–6) is ~9.5 hours and covers the theory in its canonical and current forms.
+**Total corpus runtime: 19h 07m.** The "core" (items 1–6) is ~9.9 hours and covers the theory in its canonical and current forms.
