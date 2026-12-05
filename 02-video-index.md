@@ -32,7 +32,7 @@
 - Presents the "700 years" claim in its original form: the three "strikes" (cataclysms) of the first millennium are one event; the strata don't show the 3rd–9th centuries; the ~930s catastrophe (Widukind's comet, "dark earth") buried the real 10th century.
 - Introduces the "phantom history" framing: the accepted chronology was built around Bible synchronisms (Eusebius), and the "dark ages" are an insertion.
 - The "year 1000" argument appears here in its original (speculative) form: post-catastrophe people "knew they were after Christ" and chose year 1000 as their new year one.
-- **Key claims:** all of Heinsohn's, as cataloged in `06-claims-and-rhetoric.md` (ledger entries C1–C12).
+- **Key claims:** all of Heinsohn's, as cataloged in [`06-claims-and-rhetoric.md`](06-claims-and-rhetoric.md) (ledger entries C1–C12).
 - **Status:** the corpus' "scholarly anchor." The host (Jacob Berman) explicitly disclaims belief ("I am not convinced by any of the people that are being interviewed") — the channel curates without endorsing.
 
 ### 2. JT_FOLLOWS_JC — *Timeline Shenanigans — When Are we? LIVE CHAT! @AlphaTalkz @uconspiracy* (2024-04-06, 2:17:25)
@@ -62,7 +62,7 @@
 - The **onboarding video** for the Nephilim/clown + Little Season fusion: the "clown = Nephilim caricature" theory (Paul's book project) is linked to the timeline theory.
 - Establishes the "old world" aesthetic that the 2026 videos will fuse with UFOs: the lost advanced civilization, the "end of the old world."
 - Part of the four-video ucon sequence that feeds the Dec 2024 3-part series.
-- **Key claims:** the clown/Nephilim/demon-jester chain (see `03-creators.md` §1.2 for Paul's own account of the theory's origin).
+- **Key claims:** the clown/Nephilim/demon-jester chain (see [`03-creators.md`](03-creators.md) §1.2 for Paul's own account of the theory's origin).
 - **Status:** the *hook* content — the audience onboarding stage of the funnel.
 
 ### 6. ucon — *Timelines In The Little Season (Pt 2)* (2024-08-13, 26:07)
@@ -110,7 +110,7 @@
 
 ### 12. JT_FOLLOWS_JC — *Little Season, UFOs & The End of the Old World* (2026-07-16, 1:21:38)
 - The **UFO-disclosure fusion**: the "old world" (the 10th-century civilization) is ending; the "disclosure" narrative is part of the Little Season's endgame.
-- JT appears as a guest on "Apollo's" (Paul, *Broadcasting Seeds*) channel — the cross-promotion topology in action (see `03-creators.md` §2).
+- JT appears as a guest on "Apollo's" (Paul, *Broadcasting Seeds*) channel — the cross-promotion topology in action (see [`03-creators.md`](03-creators.md) §2).
 - **Key claims:** the "end of the old world"; UFOs as part of the Little Season endgame (the "false flag" / "demonic deception" framing from the chat).
 - **Status:** the theory's 2026 extension into the UFO-disclosure niche — the audience-expansion stage.
 
@@ -132,17 +132,17 @@ Per the research prompt, this index also maps the **critic side** of the debate.
 
 | Critic / outlet | What they say (verified 2026-12-04) | Where recorded |
 |---|---|---|
-| **Dwardu Cardona** (editor, *Aeon*) | Detailed refutation of Heinsohn's stratigraphic and calendar claims, *from within* the Velikovskian ecosystem. | `05-assessment.md` rows 1.5–1.7; `03-creators.md` §5.2; `raw/research_heinsohn.md` |
-| **Ev Cochrane** (publisher, *Aeon*) | Same milieu; the *Aeon* split (supporters *and* critics published by the same outlet). | `03-creators.md` §5.2–5.3 |
-| **Lester Mitcham** (NZ researcher), **Anthony Rees** (UK researcher) | Named Heinsohn critics (the in-niche refutations). | `03-creators.md` §5.2 |
-| **William H. Stiebing Jr.** (Professor of History, Univ. of New Orleans) | Named Heinsohn critic. | `03-creators.md` §5.2 |
-| **The Fomenko rebuttal record** (Wikipedia, "New Chronology (Fomenko)", Reception section) | The standard counter-arguments that apply *mutatis mutandis*: dendrochronology to 12,410 cal BP; the C14 calibration curve (±163 yrs over 26,000 yrs); the "rearranging, merging, and removing monarchs" method charge. | `01-core-theory.md` §4.2; `05-assessment.md` row 1.5; `03-creators.md` §5.2 |
-| **Amélie Kuhrt (UCL) / Kenneth Kitchen** | On Rohl's New Chronology (the closest academic analog): "not at present convinced that the radical redatings proposed stand up to close examination." | `01-core-theory.md` §4.2; `03-creators.md` §5.2 |
-| **The Illig rebuttal record** (Wikipedia, "Heribert Illig") | On the 1991 phantom-time hypothesis (the direct ancestor of the "year 1000 was chosen" claim): "overwhelming evidence… contradict the hypothesis and it failed to gain the support of historians and archaeologists." | `01-core-theory.md` §4.3; `05-assessment.md` row 1.7 |
-| **Mainstream media** | **No coverage** (Bing search, 2026-12-04, for the theory's signature phrases: no major-outlet results). The theory has not had a mainstream moment; its "reception" is the niche itself. | `03-creators.md` §5.1 |
-| **Reddit / forums** (r/archaeology, r/history, r/conspiracy, r/ancient_aliens) | Dismissive reception; the "conspiracy theory" label applied immediately; no in-favor reception. | `03-creators.md` §5.3 |
+| **Dwardu Cardona** (editor, *Aeon*) | Detailed refutation of Heinsohn's stratigraphic and calendar claims, *from within* the Velikovskian ecosystem. | [`05-assessment.md`](05-assessment.md) rows 1.5–1.7; [`03-creators.md`](03-creators.md) §5.2; `raw/research_heinsohn.md` |
+| **Ev Cochrane** (publisher, *Aeon*) | Same milieu; the *Aeon* split (supporters *and* critics published by the same outlet). | [`03-creators.md`](03-creators.md) §5.2–5.3 |
+| **Lester Mitcham** (NZ researcher), **Anthony Rees** (UK researcher) | Named Heinsohn critics (the in-niche refutations). | [`03-creators.md`](03-creators.md) §5.2 |
+| **William H. Stiebing Jr.** (Professor of History, Univ. of New Orleans) | Named Heinsohn critic. | [`03-creators.md`](03-creators.md) §5.2 |
+| **The Fomenko rebuttal record** (Wikipedia, "New Chronology (Fomenko)", Reception section) | The standard counter-arguments that apply *mutatis mutandis*: dendrochronology to 12,410 cal BP; the C14 calibration curve (±163 yrs over 26,000 yrs); the "rearranging, merging, and removing monarchs" method charge. | [`01-core-theory.md`](01-core-theory.md) §4.2; [`05-assessment.md`](05-assessment.md) row 1.5; [`03-creators.md`](03-creators.md) §5.2 |
+| **Amélie Kuhrt (UCL) / Kenneth Kitchen** | On Rohl's New Chronology (the closest academic analog): "not at present convinced that the radical redatings proposed stand up to close examination." | [`01-core-theory.md`](01-core-theory.md) §4.2; [`03-creators.md`](03-creators.md) §5.2 |
+| **The Illig rebuttal record** (Wikipedia, "Heribert Illig") | On the 1991 phantom-time hypothesis (the direct ancestor of the "year 1000 was chosen" claim): "overwhelming evidence… contradict the hypothesis and it failed to gain the support of historians and archaeologists." | [`01-core-theory.md`](01-core-theory.md) §4.3; [`05-assessment.md`](05-assessment.md) row 1.7 |
+| **Mainstream media** | **No coverage** (Bing search, 2026-12-04, for the theory's signature phrases: no major-outlet results). The theory has not had a mainstream moment; its "reception" is the niche itself. | [`03-creators.md`](03-creators.md) §5.1 |
+| **Reddit / forums** (r/archaeology, r/history, r/conspiracy, r/ancient_aliens) | Dismissive reception; the "conspiracy theory" label applied immediately; no in-favor reception. | [`03-creators.md`](03-creators.md) §5.3 |
 
-**The structural point:** the critic side of this debate is not a *video ecosystem* (there is no anti-"700 years" channel network that mirrors the proponent one); it is a *record* — the independent dating methods (dendrochronology, ice cores, radiocarbon, non-Western calendars, eclipses) plus the named specialist critics. The proponent side's response to that record is the *burden-of-proof inversion* cataloged in `06-claims-and-rhetoric.md` (ledger entry C3): "you want proof? show me a counterexample."
+**The structural point:** the critic side of this debate is not a *video ecosystem* (there is no anti-"700 years" channel network that mirrors the proponent one); it is a *record* — the independent dating methods (dendrochronology, ice cores, radiocarbon, non-Western calendars, eclipses) plus the named specialist critics. The proponent side's response to that record is the *burden-of-proof inversion* cataloged in [`06-claims-and-rhetoric.md`](06-claims-and-rhetoric.md) (ledger entry C3): "you want proof? show me a counterexample."
 
 ## Recommended watch list
 

@@ -17,99 +17,83 @@
 
 ## 2. Concept map (how the ideas relate)
 
-```
-                    [BIBLE / REVELATION 20]
-                 millennium + "loosed a little season"
-                              |
-        +---------------------+---------------------+
-        |                     |                       |
- [PRETERISM: the 70 CE      [THE MILLENNIUM         [THE "LITTLE SEASON"
-  reading of Revelation]     "already happened"        = NOW (2024–2026)]
-                              claim]                        |
-        |                     |                       [Satan released ~930s/
-        |                     |                         ~1070/1776 (variants)]
-        |                     |                       [UFO disclosure, "end of
-        |                     |                         the old world" (2026)]
-        |                     v
-        |        [IF the millennium happened in the 1st–10th c.,
-        |         WHERE ARE THE 1,000 YEARS IN THE GROUND?]
-        |                     |
-        |                     v
-        |        [HEINSOHN: ~700 years were inserted; the strata
-        |         don't show the 3rd–9th c.; the ~930s "10th Century
-        |         CE Catastrophe" (Widukind's comet, "dark earth")
-        |         buried the real 10th c.; "year 1000" was chosen]
-        |                     |
-        +---------------------+---- [MUD FLOOD / TARTARIA: the geology +
-                                      the "lost advanced world" narrative]
-                                      |
-                                      v
-                          [THE PAYOFF: "Christ is 800 years closer;
-                           he was not a liar" — eschatological urgency
-                           = audience retention = monetization]
+```mermaid
+flowchart TD
+    BIBLE["BIBLE / REVELATION 20<br/>millennium + 'loosed a little season'"]
+    PRET["PRETERISM:<br/>the 70 CE reading of Revelation"]
+    MILL["THE MILLENNIUM<br/>the 'already happened' claim"]
+    LS["THE 'LITTLE SEASON' = NOW<br/>(2024–2026)"]
+    SATAN["Satan released ~930s / ~1070 / 1776<br/>(the variants)"]
+    UFO["UFO disclosure, 'end of the old world'<br/>(2026)"]
+    Q["IF the millennium happened in the 1st–10th c.,<br/>WHERE ARE THE 1,000 YEARS IN THE GROUND?"]
+    HEIN["HEINSOHN: ~700 years were inserted; the strata don't show<br/>the 3rd–9th c.; the ~930s '10th Century CE Catastrophe'<br/>(Widukind's comet, 'dark earth') buried the real 10th c.;<br/>the 'year 1000' was chosen"]
+    MUD["MUD FLOOD / TARTARIA:<br/>the geology + the 'lost advanced world' narrative"]
+    PAY["THE PAYOFF: 'Christ is 800 years closer; he was not a liar'<br/>— eschatological urgency = audience retention = monetization"]
+
+    BIBLE --> PRET
+    BIBLE --> MILL
+    BIBLE --> LS
+    LS --> SATAN
+    SATAN --> UFO
+    PRET --> Q
+    MILL --> Q
+    Q --> HEIN
+    HEIN --> PAY
+    MUD --> PAY
 ```
 
 The load-bearing joint: **the theology supplies the urgency, the archaeology supplies the "proof," and the community supplies the corroboration.** Remove any one and the structure collapses into (respectively) a plain dating error, a plain eschatological belief, or a plain conspiracy claim.
 
 ## 3. Topic map (who says what, who influences whom)
 
-```
- LINEAGE (the "short chronology" idea)
- ─────────────────────────────────────
- Immanuel Velikovsky (1950, *Worlds in Collision*; "canonical pseudoscience")
-   └─> journal KRONOS (1974+)
-         ├─(1985) Gunnar Heinsohn enters English-language *Kronos*
-         └─(1991) Heribert Illig "phantom time" (297 yrs; AD 1000 motive)
-                   └─(2006) Florin Diacu *The Lost Millennium*
- Anatoly Fomenko (Moscow State Univ.; "New Chronology"; RAS resolutions 1999/2003 call it
-  pseudoscience; 2004 "Anti-Book"; recent state-adjacent rehabilitation)
- David Rohl (*A Test of Time*, 1995; Egypt −350 yrs; Kitchen/Kuhrt rebuttal)
+```mermaid
+flowchart TD
+    VEL["Immanuel Velikovsky (1950, <i>Worlds in Collision</i>; 'canonical pseudoscience')"]
+    KRONOS["journal KRONOS (1974+)"]
+    HEINSOHN["Gunnar Heinsohn (1943–2023; Bremen; social pedagogy; <i>Kronos</i> 1985;<br/><i>Mein Leben unter Wikingern</i> 2003; 2011 presentation;<br/><i>The 10th Century CE Catastrophe</i> 2013; Liberty Award 2016)<br/>supporters: Rose, Mullen, Greenberg, Whelton, Illig, Sweeney<br/>critics: Cardona, Mitcham, Stiebing, Rees, Cochrane (Aeon/Kronos milieu)"]
+    ILLIG["Heribert Illig 'phantom time' (1991; 297 yrs; AD 1000 motive)"]
+    DIACU["Florin Diacu <i>The Lost Millennium</i> (2006)"]
+    FOMENKO["Anatoly Fomenko (Moscow State Univ.; 'New Chronology'; RAS resolutions 1999/2003 call it pseudoscience; 2004 'Anti-Book'; recent state-adjacent rehabilitation)"]
+    ROHL["David Rohl (<i>A Test of Time</i>, 1995; Egypt −350 yrs; Kitchen/Kuhrt rebuttal)"]
+    VARVALLEY["VAR VALLEY — Jacob Berman + Dj Seanski; 887 subs; 'I am not convinced…'"]
+    JTU["JT_FOLLOWS_JC × ucon (Paul Stobbs)<br/><i>Is Our Timeline Correct?</i> Parts 1–3 (2024-12)"]
+    UCON4["ucon's 4 'Little Season timeline' videos (2024)<br/>70 AD / 480 AD / 1260-days-1776 variants"]
+    V1["Biblical Case 1st c. (w/ JasonJack)"]
+    V2["Did John Witness the 6th c. Apocalypse?"]
+    V3["Little Season, UFOs &amp; End of the Old World"]
+    V4["Satan's Little Season — Ep 100"]
+    V5["Did Christ's 1,000-Year Reign Already Happen?"]
+    BRIAN["BRIAN 'BENNIS THE MENACE' (<i>Ancient Angels</i>; 'Mud Flood was Armageddon'; Tartaria / 'old world')<br/>+ AlphaTalkz (Vitali), JasonJack ('Humanly Curious'), 'Apollo' (Broadcasting Seeds), Demon Racer"]
+    MONJT["JT: AdSense + Modern Roots Life (sponsor) + Mixtape (Telegram) + Patreon + jtfollowsjc.com (merch, Members Only) + Echoes of Truth Network (coaching)"]
+    MONUCON["ucon: book (GoFundMe £12,758/£15K → Amazon, B0D8FPB89G) + Rumble + Patreon"]
 
- HEINSOHN (the direct source of "700 years")
- ─────────────────────────────────────────
- Gunnar Heinsohn (1943–2023; Bremen; social pedagogy; *Kronos* 1985;
-   *Mein Leben unter Wikingern* 2003; 2011 presentation; *The 10th Century
-   CE Catastrophe* 2013; Liberty Award 2016)
-   supporters: Rose, Mullen, Greenberg, Whelton, Illig, Sweeney
-   critics:    Cardona, Mitcham, Stiebing, Rees, Cochrane  (Aeon/Kronos milieu)
-        |
-        | 2023-11-26: uploaded by
-        v
- VAR VALLEY (Jacob Berman + Dj Seanski; 887 subs; "I am not convinced…")
-        |
-        | 2024-12: read + discussed in
-        v
- JT_FOLLOWS_JC × ucon (Paul Stobbs)  ──"Is Our Timeline Correct?" Parts 1–3
-        |                        \
-        | 2025–26: extension      \ 2024: ucon's 4 "Little Season timeline" videos
-        v                         \ (70 AD / 480 AD / 1260-days-1776 variants)
- [Biblical Case 1st c. (w/ JasonJack)]  [Did John Witness the 6th c. Apocalypse?]
- [Little Season, UFOs & End of the Old World]  [Satan's Little Season Ep 100]
- [Did Christ's 1,000-Year Reign Already Happen?]
-        |
-        | fused with
-        v
- BRIAN "BENNIS THE MENACE" (*Ancient Angels* film; "Mud Flood was Armageddon"
-   channel; Tartaria / "old world" narrative)  +  AlphaTalkz (Vitali),
-   JasonJack ("Humanly Curious"), "Apollo" (Broadcasting Seeds), Demon Racer
-
- MONETIZATION (per node)
- ─────────────────────
- JT: AdSense + Modern Roots Life (sponsor) + Mixtape (Telegram) + Patreon
-     + jtfollowsjc.com (merch, Members Only) + Echoes of Truth Network (coaching)
- ucon: book (GoFundMe £12,758/£15K → Amazon, B0D8FPB89G) + Rumble + Patreon
+    VEL --> KRONOS
+    KRONOS --> HEINSOHN
+    KRONOS --> ILLIG
+    ILLIG --> DIACU
+    HEINSOHN -->|"2023-11-26: uploaded by"| VARVALLEY
+    VARVALLEY -->|"2024-12: read + discussed in"| JTU
+    JTU --> UCON4
+    JTU --> V1
+    JTU --> V2
+    JTU --> V3
+    JTU --> V4
+    JTU --> V5
+    JTU -->|"fused with"| BRIAN
+    JTU --> MONJT
+    JTU --> MONUCON
 ```
 
 ## 4. Index of the dossier
 
 | File | Contents |
 |---|---|
-| [`01-core-theory.md`](01-core-theory.md) | What the claim exactly is; the affected dates; the proponents' evidence (strata, "dark earth," comets, ports, the 600-year gap, the "pilot" story); the calendar-as-lie claim; the lineage (Velikovsky → Fomenko/Rohl/Illig → Heinsohn); the mainstream response (named scholars and works on both sides). |
-| [`02-video-index.md`](02-video-index.md) | All 14 corpus videos (table + per-video 3–6-bullet summaries + key claims) + a recommended **watch list** (order + time estimates). |
-| [`03-creators.md`](03-creators.md) | Media profiles: JT_FOLLOWS_JC, ucon / Paul Stobbs, Var Valley, the supporting cast; the cross-promotion topology; the monetization architecture; **reception & coverage** (no mainstream media; the lineage's reception record; the community's self-awareness and internal dissent). |
-| [`04-preterism.md`](04-preterism.md) | Beginner's primer: eschatology, the millennium (Rev 20), futurism / premillennialism / amillennialism / postmillennialism / partial & full preterism; how the compressed timeline is used inside preterist arguments (the variants: 70 AD / 480 AD / 536 AD / 1776); what mainstream theologians respond. |
-| [`05-assessment.md`](05-assessment.md) | The four-tier assessment: (a) mainstream-accepted, (b) legitimate minority academic views, (c) fringe/popular theories, (d) pseudoscience — with a rationale per major claim. |
-| [`06-claims-and-rhetoric.md`](06-claims-and-rhetoric.md) | The **claims ledger**: every significant claim with type, evidence offered, status, overstatements, named fallacies, emotional appeals, and counter-evidence; plus a per-speaker pattern summary. |
+| [[`01-core-theory.md`](01-core-theory.md)](01-core-theory.md) | What the claim exactly is; the affected dates; the proponents' evidence (strata, "dark earth," comets, ports, the 600-year gap, the "pilot" story); the calendar-as-lie claim; the lineage (Velikovsky → Fomenko/Rohl/Illig → Heinsohn); the mainstream response (named scholars and works on both sides). |
+| [[`02-video-index.md`](02-video-index.md)](02-video-index.md) | All 14 corpus videos (table + per-video 3–6-bullet summaries + key claims) + a recommended **watch list** (order + time estimates). |
+| [[`03-creators.md`](03-creators.md)](03-creators.md) | Media profiles: JT_FOLLOWS_JC, ucon / Paul Stobbs, Var Valley, the supporting cast; the cross-promotion topology; the monetization architecture; **reception & coverage** (no mainstream media; the lineage's reception record; the community's self-awareness and internal dissent). |
+| [[`04-preterism.md`](04-preterism.md)](04-preterism.md) | Beginner's primer: eschatology, the millennium (Rev 20), futurism / premillennialism / amillennialism / postmillennialism / partial & full preterism; how the compressed timeline is used inside preterist arguments (the variants: 70 AD / 480 AD / 536 AD / 1776); what mainstream theologians respond. |
+| [[`05-assessment.md`](05-assessment.md)](05-assessment.md) | The four-tier assessment: (a) mainstream-accepted, (b) legitimate minority academic views, (c) fringe/popular theories, (d) pseudoscience — with a rationale per major claim. |
+| [[`06-claims-and-rhetoric.md`](06-claims-and-rhetoric.md)](06-claims-and-rhetoric.md) | The **claims ledger**: every significant claim with type, evidence offered, status, overstatements, named fallacies, emotional appeals, and counter-evidence; plus a per-speaker pattern summary. |
 | [`SOURCE_LOG.md`](SOURCE_LOG.md) | Every URL/source consulted, with access dates. |
 | [`transcripts/`](transcripts/) | 14 full transcripts (one .md per video, with metadata headers). |
 

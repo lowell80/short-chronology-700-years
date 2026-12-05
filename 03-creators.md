@@ -66,8 +66,8 @@ A small, tightly cross-promoting cluster of Christian-adjacent conspiracy channe
 - **The chronology work:** "revisionist chronology theories in the tradition of Immanuel Velikovsky" — takes Velikovsky as a starting point, *criticizes* Velikovsky as "Biblical fundamentalism," and proposes an *even more drastic* revision. Core claim: the accepted chronology was "entrenched long before the scientific investigation of the past, based on the chronology provided in the Old Testament"; 19th-century archaeologists built it around Bible synchronisms (following Eusebius, 4th c.), producing a **"phantom" history of two thousand years**; Egyptian and Mesopotamian civilizations arose ~1200 BCE, not ~3200 BCE. The English-language entry point: *Kronos*, 1985.
 - **What he promoted (the "products"):** *Mein Leben unter Wikingern* (2003); *The 10th Century CE Catastrophe* (2013); the 74-minute presentation (2011); circulation in the *Kronos*/*Aeon* revisionist ecosystem.
 - **Track record of claims:** the "700 years" figure, the "35,000 sites" argument, the "mud flood" / "dark earth" geology, the Widukind-of-Corvey anchor, the "year 1000 was chosen" calendar claim — all from his presentation. The underlying data (the "35,000 sites" count, the COWE dates, the specific strata) is not independently verifiable from the corpus (see `SOURCE_LOG.md` §D).
-- **Controversies / reception:** **rejected** by mainstream historiography, archaeology, and chronology (see `05-assessment.md` rows 1.5–1.7). Named critics: *Aeon* editor **Dwardu Cardona**, NZ researcher **Lester Mitcham**, history professor **William H. Stiebing Jr.** (Univ. of New Orleans), British researcher **Anthony Rees**, *Aeon* publisher **Ev Cochrane**, **Trevor Palmer** (detailed 2014 refutation), and **Michael G. L. Baillie** (dendrochronology/radiocarbon rebuttal — the method-level refutation from a working dendrochronologist) — i.e., the theory was refuted *from within the Velikovskian ecosystem* and at the method level (see `03-creators.md` §5.2). Named supporters: Lynn E. Rose, William Mullen (Bard), Lewis M. Greenberg, Clark Whelton, **Heribert Illig**, Emmet Sweeney — "most of whom are favorably disposed towards Velikovsky." 2016 **Liberty Award** (alternative-history milieu). Peer-reviewed papers exist only for his non-chronology work (*Religion* 1992; *Journal of Genocide Research* 2000). No official "Professor Gunnar Heinsohn" YouTube channel exists.
-- **Role in this corpus:** the *source* of the archaeological premise. The JT/ucon corpus does not *originate* the theory; it *translates* Heinsohn's (fringe) historiographical claim into the Christian-conspiracy register (the "Little Season" frame, the "mud flood was Armageddon" bridge, the "Christ is 800 years closer" payoff — see `01-core-theory.md` §5).
+- **Controversies / reception:** **rejected** by mainstream historiography, archaeology, and chronology (see [`05-assessment.md`](05-assessment.md) rows 1.5–1.7). Named critics: *Aeon* editor **Dwardu Cardona**, NZ researcher **Lester Mitcham**, history professor **William H. Stiebing Jr.** (Univ. of New Orleans), British researcher **Anthony Rees**, *Aeon* publisher **Ev Cochrane**, **Trevor Palmer** (detailed 2014 refutation), and **Michael G. L. Baillie** (dendrochronology/radiocarbon rebuttal — the method-level refutation from a working dendrochronologist) — i.e., the theory was refuted *from within the Velikovskian ecosystem* and at the method level (see [`03-creators.md`](03-creators.md) §5.2). Named supporters: Lynn E. Rose, William Mullen (Bard), Lewis M. Greenberg, Clark Whelton, **Heribert Illig**, Emmet Sweeney — "most of whom are favorably disposed towards Velikovsky." 2016 **Liberty Award** (alternative-history milieu). Peer-reviewed papers exist only for his non-chronology work (*Religion* 1992; *Journal of Genocide Research* 2000). No official "Professor Gunnar Heinsohn" YouTube channel exists.
+- **Role in this corpus:** the *source* of the archaeological premise. The JT/ucon corpus does not *originate* the theory; it *translates* Heinsohn's (fringe) historiographical claim into the Christian-conspiracy register (the "Little Season" frame, the "mud flood was Armageddon" bridge, the "Christ is 800 years closer" payoff — see [`01-core-theory.md`](01-core-theory.md) §5).
 
 ### 1.5 The supporting cast (corpus-verified appearances)
 | Name / handle | Role in corpus | Notes |
@@ -83,16 +83,24 @@ A small, tightly cross-promoting cluster of Christian-adjacent conspiracy channe
 
 The network is a *star* centered on JT_FOLLOWS_JC, with ucon as the theory-source and a ring of guest channels:
 
-```
-                    [Heinsohn / Var Valley]  (source of the archaeology)
-                              |
-                    [ucon / Paul]  (source of the eschatology + 1260-day variant)
-                              |
-              [JT_FOLLOWS_JC]  (amplifier + fuser; ~71K subs)
-             /      |        \      \
-     [AlphaTalkz] [JasonJack] ["Apollo"/Broadcasting Seeds] [Demon Racer / Ancient Angels Podcast]
-             |
-     [Brian / Ancient Angels / Mud Flood was Armageddon]  (geology + "old world" cultural memory)
+```mermaid
+flowchart TD
+    HV["HEINSOHN / VAR VALLEY<br/>(source of the archaeology)"]
+    UP["UCON / PAUL<br/>(source of the eschatology + 1260-day variant)"]
+    J["JT_FOLLOWS_JC<br/>(amplifier + fuser; ~71K subs)"]
+    AT["AlphaTalkz"]
+    JJ["JasonJack"]
+    AP["'Apollo' / Broadcasting Seeds"]
+    DR["Demon Racer / Ancient Angels Podcast"]
+    BR["BRIAN / Ancient Angels / Mud Flood was Armageddon<br/>(geology + 'old world' cultural memory)"]
+
+    HV --> J
+    UP --> J
+    J --> AT
+    J --> JJ
+    J --> AP
+    J --> DR
+    AT --> BR
 ```
 
 The *mechanism* is the **live-chat / podcast format**: JT's "LIVE CHAT" videos (e.g., *Timeline Shenanigans — When Are we?*, 2:17:25) are where the theory is *workshopped* in real time with a guest, then cut into the cleaner 3-part series. The community (Telegram, Patreon, Mixtape) is where the *speculation continues* between videos.
@@ -115,7 +123,7 @@ The theory is a *product*. The revenue rails, in order of prominence in the corp
 
 - **A two-source fusion.** The theory is the product of two independent inputs — Heinsohn's archaeology (via Var Valley) and the "Little Season" preterism (via ucon) — fused by JT. Neither source alone produces the "700 years" claim *with eschatological urgency*; the fusion is the innovation.
 - **A small, insular network.** The entire 14-video corpus is three channels. The audience is the *same* audience (the Nephilim/clown + preterism + Mud Flood overlap). There is no "breakout" into mainstream media in the corpus.
-- **A monetized speculation collective.** The "700 years" is the shared *puzzle*; the Telegram group, the Mixtape, and the coaching network are the shared *answer*. The content's function is to keep the community in the "investigating" state (see `06-claims-and-rhetoric.md` §8, the "hedges that preserve momentum" device, and ledger entry C12).
+- **A monetized speculation collective.** The "700 years" is the shared *puzzle*; the Telegram group, the Mixtape, and the coaching network are the shared *answer*. The content's function is to keep the community in the "investigating" state (see [`06-claims-and-rhetoric.md`](06-claims-and-rhetoric.md) §8, the "hedges that preserve momentum" device, and ledger entry C12).
 - **A funnel from conspiracy to eschatology.** The audience enters via the Nephilim/clown content (the hook), is onboarded to the "millennium happened" (the faith claim), is given the Heinsohn "evidence" (the archaeology), and is retained by the "Little Season" countdown (the end-time). The revenue rails sit at each stage.
 
 ## 5. Reception & coverage (web-verified 2026-12-04)
@@ -126,7 +134,7 @@ The theory is a *product*. The revenue rails, in order of prominence in the corp
 
 - A search of mainstream search engines (Bing, DuckDuckGo) on 2026-12-04 for the theory's signature phrases ("700 years added to the timeline," "the 10th century catastrophe," "mud flood tartaria," "little season 700 years") returns **no coverage in major news outlets** (no NYT, BBC, Reuters, AP, Guardian, etc.).
 - The theory's entire public footprint is: **YouTube** (the 3 channels in the corpus), **Rumble** (ucon's primary platform), **Telegram** (JT's Mixtape, community groups), **Patreon**, the **GoFundMe/Amazon** book pipeline, and the small **Kronos/Aeon** print/web ecosystem.
-- **Interpretation:** this is a *niche-to-niche* theory. It has not had a "mainstream moment." Its audience is the *existing* conspiracy/eschatology audience, recruited from the Nephilim/clown and preterism content it is fused with. The "700 years" claim is a *retention* device for that audience, not a *growth* device — it does not need to be true to function, because its function is eschatological, not informational (see `05-assessment.md` §2).
+- **Interpretation:** this is a *niche-to-niche* theory. It has not had a "mainstream moment." Its audience is the *existing* conspiracy/eschatology audience, recruited from the Nephilim/clown and preterism content it is fused with. The "700 years" claim is a *retention* device for that audience, not a *growth* device — it does not need to be true to function, because its function is eschatological, not informational (see [`05-assessment.md`](05-assessment.md) §2).
 
 ### 5.2 The academic/specialist fringe (the lineage's reception)
 
@@ -140,7 +148,7 @@ The pattern is uniform across the lineage: **rejected by the relevant mainstream
   - **Conspiracy scope:** "Fomenko states that world history prior to 1600 was deliberately falsified… by the Vatican, the Holy Roman Empire and pro-German Romanov dynasty." The scope "has been compared to J. R. R. Tolkien's fantasy world."
   - **Reception in Russia:** nuanced — the **Russian Academy of Sciences passed resolutions (1999; reaffirmed 2003) declaring the New Chronology pseudoscience**, and Fomenko received the **2004 "Anti-Book" anti-prize**; Fomenko himself is a RAS member and winner of the State Prize of the Russian Federation (for other work). The more recent state-adjacent interest (S. Glazyev 2020; observers M. Halperin 2011, P. Laruelle *The Russian Review* 2012) is a political rehabilitation, not an institutional endorsement — a reminder that short-chronology theories can be *state*-adjacent as well as fringe.
 - **Rohl (1995+):** Amélie Kuhrt (UCL), in a standard reference work: "most archaeologists and ancient historians are **not at present convinced** that the radical redatings proposed stand up to close examination." Most vocal critic: **Kenneth Kitchen**.
-- **Illig (1991):** Wikipedia: "Overwhelming evidence — such as archaeological remains, scientific dating methods, astronomical records as well as calendars in other European countries, most of Asia and parts of pre-Columbian America — **contradict the hypothesis** and it failed to gain the support of historians and archaeologists." The direct ancestor of the "year 1000 was chosen" claim (see `01-core-theory.md` §4.3).
+- **Illig (1991):** Wikipedia: "Overwhelming evidence — such as archaeological remains, scientific dating methods, astronomical records as well as calendars in other European countries, most of Asia and parts of pre-Columbian America — **contradict the hypothesis** and it failed to gain the support of historians and archaeologists." The direct ancestor of the "year 1000 was chosen" claim (see [`01-core-theory.md`](01-core-theory.md) §4.3).
 - **Heinsohn (2003–2023):** named critics: *Aeon* editor **Dwardu Cardona**, New Zealand researcher **Lester Mitcham**, Professor of History (Univ. of New Orleans) **William H. Stiebing Jr.**, British researcher **Anthony Rees**, *Aeon* publisher **Ev Cochrane**, **Trevor Palmer** (detailed 2014 refutation), and **Michael G. L. Baillie** (dendrochronology/radiocarbon rebuttal). Note the *composition* of the critics: Cardona and Cochrane are *Aeon* figures — i.e., the theory was criticized **from within the Velikovskian ecosystem**, by people who had taken it seriously enough to analyze it — and Baillie's rebuttal is the *method-level* refutation (from a working dendrochronologist). That is a stronger refutation than dismissal: the fringe's own specialists rejected it, and the dating methods he relies on were refuted by a practitioner of one of them. Heinsohn's 2016 **Liberty Award** (an alternative-history/free-speech milieu award) marks where the theory sits: in the *Kronos/Aeon* ecosystem, not in archaeology.
 
 ### 5.3 The in-niche ecosystem (support and dissent)
@@ -148,8 +156,8 @@ The pattern is uniform across the lineage: **rejected by the relevant mainstream
 - **Supporters (Heinsohn):** Lynn E. Rose (philosophy), William Mullen (classics, Bard), Lewis M. Greenberg (art history), Clark Whelton, **Heribert Illig**, Emmet Sweeney — "most of whom are favorably disposed towards Velikovsky."
 - **The *Aeon* split:** *Aeon* (the magazine) published both Heinsohn's supporters *and* his most detailed critics (Cardona, Cochrane). The Velikovskian ecosystem is not monolithic; it contains a robust internal dissent.
 - **The Mud Flood community:** a parallel niche (Brian "Bennis the Menace") that supplies the *geology* and the "Tartaria" cultural memory. The JT corpus explicitly bridges to it (Part 1 [00:39:40]: "the Mud Flood was Armageddon. And I'm thinking like he might be right"). The two niches (Mud Flood geology + Little Season eschatology) are the two halves of the fused theory.
-- **Reddit / forums:** the standard reception in r/archaeology, r/history, r/conspiracy, and r/ancient_aliens is dismissive (the "conspiracy theory" label is applied immediately). No *in-favor* reception exists in the mainstream subreddits; the theory's "defense" is the burden-of-proof inversion cataloged in `06-claims-and-rhetoric.md` (entry C3).
-- **Inter-niche dispute (web-verified 2026-12-04):** the **Truthunedited** dispute (Apr 2024) is the corpus' first *documented* public collision with a large Christian channel (795K subs): *Truthunedited*'s "I'M SORRY PRETERISTS! … WE ARE NOT IN SATAN'S LIL SEASON" (2024-04-10) drew JT's "Did TruthUnedited 'DEBUNK' the Little Season? Fact-Checking the Fack-Checker" (2024-04-17) — the "fact-check the fact-checker" house style in action (see `03-creators.md` §1.1). Note what this shows: the theory's *actual* boundary is not academia (which doesn't engage) but the *larger Christian-eschatology niche*, where it is contested — and the response is rhetorical, not evidential.
+- **Reddit / forums:** the standard reception in r/archaeology, r/history, r/conspiracy, and r/ancient_aliens is dismissive (the "conspiracy theory" label is applied immediately). No *in-favor* reception exists in the mainstream subreddits; the theory's "defense" is the burden-of-proof inversion cataloged in [`06-claims-and-rhetoric.md`](06-claims-and-rhetoric.md) (entry C3).
+- **Inter-niche dispute (web-verified 2026-12-04):** the **Truthunedited** dispute (Apr 2024) is the corpus' first *documented* public collision with a large Christian channel (795K subs): *Truthunedited*'s "I'M SORRY PRETERISTS! … WE ARE NOT IN SATAN'S LIL SEASON" (2024-04-10) drew JT's "Did TruthUnedited 'DEBUNK' the Little Season? Fact-Checking the Fack-Checker" (2024-04-17) — the "fact-check the fact-checker" house style in action (see [`03-creators.md`](03-creators.md) §1.1). Note what this shows: the theory's *actual* boundary is not academia (which doesn't engage) but the *larger Christian-eschatology niche*, where it is contested — and the response is rhetorical, not evidential.
 
 ### 5.4 The community's self-awareness (the "conspiracy theory" label)
 
@@ -157,7 +165,7 @@ The corpus shows the community is *aware* of the "conspiracy theory" accusation 
 
 > "…another thing you hear quite a lot is if you're wrong then you've wasted all your time on a conspiracy theory when you should be spreading the gospel and dealing with real Doctrine… it's kind of like well actually this does really matter and this does affect people in a big way…"
 
-And [01:26:33–01:27:06] (the reframe) — see `06-claims-and-rhetoric.md`, entry C10.
+And [01:26:33–01:27:06] (the reframe) — see [`06-claims-and-rhetoric.md`](06-claims-and-rhetoric.md), entry C10.
 
 **The rhetorical move:** the "conspiracy theory" accusation is *reframed* as a *theological* defense — the theory is not a conspiracy; it is the *gospel* (it makes Christ "800 years closer" and "not a liar"). This is the community's immune response to the only external criticism it takes seriously. It is also the theory's *core vulnerability*: the entire argument is load-bearing on a theological payoff, which means it is *not* independently testable as a historical claim — it is a *faith* claim wearing an archaeological costume.
 
@@ -165,7 +173,7 @@ And [01:26:33–01:27:06] (the reframe) — see `06-claims-and-rhetoric.md`, ent
 
 The corpus also records *internal* dissent — the community is not monolithic:
 
-- **The variant problem:** the millennium's start date is not agreed (70 AD / 480 AD / 536 AD / 1776-hinge). The 3-part series' hosts joke about "a very long little season" (Part 1 [00:40:50]) — the community's *self-mockery* about the internal inconsistency (see `04-preterism.md` Part 2).
+- **The variant problem:** the millennium's start date is not agreed (70 AD / 480 AD / 536 AD / 1776-hinge). The 3-part series' hosts joke about "a very long little season" (Part 1 [00:40:50]) — the community's *self-mockery* about the internal inconsistency (see [`04-preterism.md`](04-preterism.md) Part 2).
 - **JT's heavenly-kingdom divergence:** JT states (Part 3 [00:21:49]) that "the millennial kingdom was a has always been a Heavenly Kingdom" — *against* the earthly-reign variant his own audience holds. The *theology* is negotiable; the *archaeology* is the fixed point.
 - **ucon's hedges:** Paul's signature "that's just again just a speculation to try and fill the time" (1260 Days [00:12:00]) is the community's *epistemic safety valve* — the boldest claims are always framed as *open questions*, never as settled doctrine. This is what allows the community to hold mutually incompatible variants in tension without "splitting."
 

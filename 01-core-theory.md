@@ -1,6 +1,6 @@
 # 01 — Core Theory: A Complete, Structured, Neutral Exposition
 
-> The "700 extra years" short-chronology theory, as it is argued in the 14-video corpus. This is a **factual map** of what the theory claims, the evidence it cites, its variants, and its lineage. It is *not* an evaluation (see `05-assessment.md`), not a claims ledger (see `06-claims-and-rhetoric.md`), and not a primer (see `04-preterism.md`).
+> The "700 extra years" short-chronology theory, as it is argued in the 14-video corpus. This is a **factual map** of what the theory claims, the evidence it cites, its variants, and its lineage. It is *not* an evaluation (see [`05-assessment.md`](05-assessment.md)), not a claims ledger (see [`06-claims-and-rhetoric.md`](06-claims-and-rhetoric.md)), and not a primer (see [`04-preterism.md`](04-preterism.md)).
 > Quotes from auto-generated captions (transcription errors possible), keyed to `transcripts/`.
 
 ## 1. The thesis in one sentence
@@ -43,8 +43,8 @@ The **payoff** (what the theory gives its audience): the second coming is not 2,
 
 ### 2.4 The eschatological component (the "Little Season")
 - **The claim:** the millennium (Revelation 20) *already happened*; the "Little Season" (the post-millennial period of Satan's release) began in the ~930s / ~1070 CE / 1776 (by variant) and is *ongoing* in the 2020s. "Are we living in Satan's Little Season?" (Ep 100, 2026-10-06) is the community's self-description.
-- **The preterist substrate:** the AD 70 fulfillment of Revelation (the temple destruction as the "second coming" in judgment) — made standalone in *The Biblical Case for the 1st Century Return of Christ* (2025-08-10). See `04-preterism.md` for the full primer.
-- **The variants** (the community has not converged; see `04-preterism.md` Part 2):
+- **The preterist substrate:** the AD 70 fulfillment of Revelation (the temple destruction as the "second coming" in judgment) — made standalone in *The Biblical Case for the 1st Century Return of Christ* (2025-08-10). See [`04-preterism.md`](04-preterism.md) for the full primer.
+- **The variants** (the community has not converged; see [`04-preterism.md`](04-preterism.md) Part 2):
   - **The 70 AD variant** (main): millennium 70 CE → ~1070 CE; "a very long little season" (Part 1 [00:40:50–00:41:00]).
   - **The 480 AD variant**: Christ returned 70 CE, "the reign didn't begin until 400 years later" (480 CE) (ucon, *Timeline Speculations* [00:07:47–00:08:14]).
   - **The 536 AD anchor** (background): the volcanic "darkness" as the preterist judgment event.
@@ -57,7 +57,7 @@ The **payoff** (what the theory gives its audience): the second coming is not 2,
 
 ### 2.6 The payoff
 - **The claim (soteriological):** "Christ is no longer 2,000 years away… Christ is 800 years closer and he fulfilled his promise he was not a liar this changes you know this is spreading the gospel" (Part 3 [01:26:33–01:27:06]).
-- **The function:** the payoff is what converts the (false) chronological claim into a *faith benefit*. It is the emotional and theological core of the theory, and it is what gives the theory its *retention* power (see `05-assessment.md` §2).
+- **The function:** the payoff is what converts the (false) chronological claim into a *faith benefit*. It is the emotional and theological core of the theory, and it is what gives the theory its *retention* power (see [`05-assessment.md`](05-assessment.md) §2).
 
 ## 3. The argument's structure (the chain)
 
@@ -69,14 +69,14 @@ The theory's internal logic, as a chain of steps (each step is a link that must 
 4. **"Evidence":** the strata show 1st-c. and 9th–10th-c. material side by side (the "35,000 sites"); the ~930s catastrophe (Widukind's comet, "dark earth") buried the real 10th century; the calendar's "year 1000" was chosen (in the strongest version, deliberately) to fit Revelation 20.
 5. **Payoff:** the ~930s event was the release of Satan; the "Little Season" began then (or 1070, or 1776) and is ongoing; "Christ is 800 years closer."
 
-**The load-bearing link** is step 4 (the chronological "evidence"). Steps 1–3 and 5 are theological; step 4 is a *historical/chronological* claim, and it is the step that is rejected by mainstream chronology (see `05-assessment.md`, rows 1.5–1.12). A preterist can accept steps 1–3 and 5 *without* step 4; the compressed-timeline community accepts all five *together*, because step 4 is what gives step 5 its "evidence."
+**The load-bearing link** is step 4 (the chronological "evidence"). Steps 1–3 and 5 are theological; step 4 is a *historical/chronological* claim, and it is the step that is rejected by mainstream chronology (see [`05-assessment.md`](05-assessment.md), rows 1.5–1.12). A preterist can accept steps 1–3 and 5 *without* step 4; the compressed-timeline community accepts all five *together*, because step 4 is what gives step 5 its "evidence."
 
 ## 4. The lineage (where the theory comes from)
 
 The "700 extra years" idea is not new. A critical distinction first (per `raw/research_short_chronology.md`): the ~700-year figure in the seed videos is an **A.D.-era "phantom time"** claim (Heinsohn's ~700 missing years between 1 and 930 AD) — it is *not* the B.C. short-chronology schools (Velikovsky's ~500, Rohl's ~350, Fomenko's 1,000+), which are a *separate* (albeit related) family of claims. The corpus fuses the two without distinguishing them. Four traditions feed the ecosystem:
 
 1. **A.D.-era "phantom time"** — Heinsohn's 700 years in AD 1–930 (the seed videos' actual claim).
-2. **B.C. short-chronology schools** — Velikovsky (~500 yrs), Rohl (up to ~350), James & Rohl (250), Fomenko (1,000+); plus the much smaller *legitimate* High/Middle/Low debates (±56–120 years for the Mesopotamian Middle Bronze Age — a live, bounded, peer-reviewed academic debate, the contrast case for tier (b) in `05-assessment.md`).
+2. **B.C. short-chronology schools** — Velikovsky (~500 yrs), Rohl (up to ~350), James & Rohl (250), Fomenko (1,000+); plus the much smaller *legitimate* High/Middle/Low debates (±56–120 years for the Mesopotamian Middle Bronze Age — a live, bounded, peer-reviewed academic debate, the contrast case for tier (b) in [`05-assessment.md`](05-assessment.md)).
 3. **19th-century predecessors** — **Gerald Massey** (1828–1907), the English poet/egyptologist who worked at the British Museum beside Samuel Birch, *The Natural Genesis* (1875), *Ancient Egypt: The Light of the World* (1907); his compressed-chronology claims were "widely rejected by mainstream historians" (a 2007 survey of 20 Egyptologists, including Kitchen and Leprohon, found his work "not considered significant in the field of modern Egyptology"). (Massey's *The Seven Lamps of History* (1883) is cited in the short-chronology literature as a 19th-c. precedent, but is single-source-attested; J. A. Hallam, named in the same lineage, is *not* independently verified.) Deeper antecedents in the Fomenko framing: Newton's *The Chronology of Ancient Kingdoms Amended* (1728), Jean Hardouin's 17th-c. forgery hypothesis, Nikolai Morozov.
 4. **The medieval "Phantom Time" conspiracy** — Illig's 297-year insertion (AD 614–911), a separate theory Heinsohn later collaborated on.
 
@@ -105,7 +105,7 @@ His chronology work (per the Wikipedia article, with references, and per his own
 - **Relevant works:** *Die Sumerer gab es nicht* (1988), *Mein Leben unter Wikingern* (2003), *The 10th Century CE Catastrophe* (2013), and the 74-minute presentation *"The 10th Century CE Catastrophe / A New Chronology"* (2011) — the video Var Valley uploaded (2023-11-26) and the JT/ucon 3-part series (Dec 2024) is a guided tour of. (No official "Professor Gunnar Heinsohn" YouTube channel exists; the name appears in titles on Var Valley, History Valley, UnderstandingConspiracy, Planet Amnesia, JT_FOLLOWS_JC, etc. The key video appearances: the 74-minute presentation (2011), the 4 June 2022 livestream interview (Var Valley/History Valley), and the 2016 Toronto talk.)
 - **The eschatological layer is not his:** Heinsohn **never uses the term "little season"** (0 hits in the full interview transcript). He does discuss Revelation 20 (the 1,000-year binding, the "unchaining of the devil" = his 10th-century cataclysm) as a personal *"assumption."* The "Little Season" framing is a **secondary Christian-applier layer** — the community (ucon and JT) reads their millennial-reign theology *onto* his 930s cataclysm. The causal chain is documented in `raw/research_heinsohn.md`.
 
-**The mainstream response:** Heinsohn's thesis is **rejected** by mainstream historiography, archaeology, and chronology (see `05-assessment.md` row 1.5 for the full refutation).
+**The mainstream response:** Heinsohn's thesis is **rejected** by mainstream historiography, archaeology, and chronology (see [`05-assessment.md`](05-assessment.md) row 1.5 for the full refutation).
 
 **Why Heinsohn is the *direct* source:** the "700 years" figure, the "35,000 sites" argument, the "mud flood" / "dark earth" geology, the Widukind anchor, and the "year 1000 was chosen" calendar claim are *all* from Heinsohn's presentation. The JT/ucon corpus does not *originate* the theory; it *translates* it into the Christian-conspiracy register.
 
@@ -149,7 +149,7 @@ The YouTube variant is thus a **three-source fusion** (Heinsohn + the Little Sea
 | **The 536 AD anchor** (background) | 536 CE (the volcanic "darkness" as the preterist judgment) | ~1536 CE (unspecified) | not developed in the 14-video corpus; connective tissue to the wider "536" genre |
 | **The 1,260-days / 1776 variant** | (the 1,260 "days" of the woman's protection, Rev 12:6) | **1776** ("history was Rewritten and in 1776 the little season began") | ucon, *1260 Days* [00:11:38–00:11:54] |
 
-The community manages the non-convergence with **irony** and **hedges** (see `04-preterism.md` Part 2). The *theology* is negotiable; the *archaeology* (the 700 years) is the fixed point.
+The community manages the non-convergence with **irony** and **hedges** (see [`04-preterism.md`](04-preterism.md) Part 2). The *theology* is negotiable; the *archaeology* (the 700 years) is the fixed point.
 
 ---
-**Cross-references:** `04-preterism.md` (the eschatology, in beginner's terms) · `05-assessment.md` (the tier-by-tier evaluation) · `06-claims-and-rhetoric.md` (the claims ledger) · `03-creators.md` (who makes the claims, and the ecosystem) · `02-video-index.md` (the 14 videos).
+**Cross-references:** [`04-preterism.md`](04-preterism.md) (the eschatology, in beginner's terms) · [`05-assessment.md`](05-assessment.md) (the tier-by-tier evaluation) · [`06-claims-and-rhetoric.md`](06-claims-and-rhetoric.md) (the claims ledger) · [`03-creators.md`](03-creators.md) (who makes the claims, and the ecosystem) · [`02-video-index.md`](02-video-index.md) (the 14 videos).
