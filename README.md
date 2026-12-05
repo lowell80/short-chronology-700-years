@@ -16,7 +16,7 @@
 
 ---
 
-## The dossier (8 deliverables)
+## The dossier (9 deliverables)
 
 | File | What it is |
 |---|---|
@@ -28,12 +28,13 @@
 | [[`05-assessment.md`](05-assessment.md)](05-assessment.md) | The four-tier assessment (mainstream / legitimate-minority / fringe / pseudoscience), claim by claim, with the positive counter-evidence (how standard chronology is *built*) |
 | [[`06-claims-and-rhetoric.md`](06-claims-and-rhetoric.md)](06-claims-and-rhetoric.md) | The claims ledger: 12 entries, each with the verbatim quote, timestamp, counter-evidence, and assessment — plus the 9 rhetorical devices in play |
 | [[`07-the-machine.md`](07-the-machine.md)](07-the-machine.md) | How the preterist content machine works: the five layers (onboarding / argumentation / exegesis / sourcing / amplification), the empty 31,102-verse commented-Bible template, map-vs-source, and the pipeline from respectable preterism to the feed |
+| [[`08-financials.md`](08-financials.md)](08-financials.md) | Follow the money (2026-12-05): the 3-book Stobbs series (Vol II Aug 2026 + Complete Works Dec 2026), the full publishing data, every platform rail (Patreon tiers, the 441-member Mixtape, merch, the price-hidden EoT coaching + MRL sponsorship), and the two-tier verified/estimated revenue tables — plus the corrections (Stobbs' hidden 128K channel, "Joe Telford" name candidate) |
 | [`SOURCE_LOG.md`](SOURCE_LOG.md) | Every source, verification status, and access failure, dated 2026-12-04/05 |
 
 ## Repository layout
 
 ```
-├── [00-intro.md](00-intro.md) … [07-the-machine.md](07-the-machine.md)   # the deliverables
+├── [00-intro.md](00-intro.md) … [07-the-machine.md](07-the-machine.md), [08-financials.md](08-financials.md)   # the deliverables
 ├── SOURCE_LOG.md                             # full source register
 ├── RESEARCH_PROMPT.md                        # the original research brief
 ├── transcripts/                              # 14 timestamped transcript files (corpus)
@@ -52,5 +53,6 @@ The corpus is 14 videos (7h 40m of content) from three channels — JT_FOLLOWS_J
 - **You have 10 minutes:** [[`00-intro.md`](00-intro.md)](00-intro.md) + the TL;DR above.
 - **You want to know if the theory is true:** [[`05-assessment.md`](05-assessment.md)](05-assessment.md) (tiers + counter-evidence) → [[`06-claims-and-rhetoric.md`](06-claims-and-rhetoric.md)](06-claims-and-rhetoric.md) (claim by claim).
 - **You want to understand the believers:** [[`03-creators.md`](03-creators.md)](03-creators.md) + [[`04-preterism.md`](04-preterism.md)](04-preterism.md).
+- **You want to see where the money is:** [[`08-financials.md`](08-financials.md)](08-financials.md) (books, rails, verified vs. estimated).
 - **You want to see how the content is made:** [[`07-the-machine.md`](07-the-machine.md)](07-the-machine.md).
 - **You're doing your own research:** start with [`SOURCE_LOG.md`](SOURCE_LOG.md) and the `transcripts/`.
