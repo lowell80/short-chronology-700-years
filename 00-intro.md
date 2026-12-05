@@ -95,6 +95,7 @@ flowchart TD
 | [[`05-assessment.md`](05-assessment.md)](05-assessment.md) | The four-tier assessment: (a) mainstream-accepted, (b) legitimate minority academic views, (c) fringe/popular theories, (d) pseudoscience — with a rationale per major claim. |
 | [[`06-claims-and-rhetoric.md`](06-claims-and-rhetoric.md)](06-claims-and-rhetoric.md) | The **claims ledger**: every significant claim with type, evidence offered, status, overstatements, named fallacies, emotional appeals, and counter-evidence; plus a per-speaker pattern summary. |
 | [[`07-the-machine.md`](07-the-machine.md)](07-the-machine.md) | How the preterist content machine works: the five layers (onboarding / argumentation / exegesis / sourcing / amplification), the empty 31,102-verse commented-Bible template, the map-vs-source method, and the pipeline from respectable preterism to the feed. |
+| [[`08-financials.md`](08-financials.md)](08-financials.md) | Follow the money (2026-12-05): the 3-book Stobbs series (Vol II Aug 2026 + Complete Works Dec 2026) with full publishing data and the BSR trajectory; every platform rail (Patreon tiers, the 441-member Mixtape, merch, EoT, MRL); the two-tier verified/estimated revenue tables; the third-party rebuttal book (Ken Ammi) and the "mashed stuff together" quote provenance. |
 | [`SOURCE_LOG.md`](SOURCE_LOG.md) | Every URL/source consulted, with access dates. |
 | [`transcripts/`](transcripts/) | 14 full transcripts (one .md per video, with metadata headers). |
 
